@@ -1,79 +1,165 @@
-# Flashcard Game
+## Project Title
 
-A fun and engaging memory card matching game built with React and Vite. Test your memory skills by matching pairs of fruit cards across multiple difficulty levels!
+> *MEMOIR - Memory Card Game*
 
-## Features
+---
 
-- **Multiple Difficulty Levels**: From Beginner (2 pairs) to Mythic (12 pairs)
-- **Progressive Unlocking**: Unlock higher levels by completing previous ones
-- **Timer Challenge**: Beat the clock to complete each level
-- **Sound Effects**: Audio feedback for matches and game events
-- **Responsive Design**: Play on desktop or mobile devices
-- **Smooth Animations**: Enjoy fluid card flipping animations
+## Student Information
+
+* **Name:** Matina Shrestha
+* **Roll Number:** 15
+* **Course / Program:** Bachelor of Computer Application
+* **Semester / Year:** 3rd Semester / 2026
+
+---
+
+## Instructor Information
+
+* **Instructor Name:** Mr. Dipak Shrestha
+* **Course Title:** React Development / Full Stack Development
+* **College Name:** Samriddhi College
+
+---
+
+## Project Overview
+
+> This project is a web-based memory card matching game developed using React for the frontend.
+> It allows players to test their memory skills by matching pairs of fruit cards across multiple difficulty levels.
+> Players must complete levels within a time limit, unlock new levels progressively, and enjoy sound effects and animations.
+> The main goal is to provide an engaging brain challenge for entertainment and cognitive training.
+
+---
+
+## Objectives
+
+* Build a responsive React application
+* Implement game logic for memory card matching
+* Add progressive difficulty levels and timer mechanics
+* Integrate sound effects and animations for better user experience
+
+---
 
 ## Technologies Used
 
-- **React 19**: Modern React with hooks for state management
-- **Vite**: Fast build tool and development server
-- **React Router DOM**: For potential future navigation features
-- **ESLint**: Code linting and quality assurance
+### Frontend
 
-## Installation
+* React.js
+* HTML, CSS, JavaScript
+* Vite
 
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
-   cd flashcards-game
-   ```
+### Backend (if applicable)
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+* None
 
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
+### Database
 
-4. Open your browser and navigate to `http://localhost:5173`
+* LocalStorage
 
-## Available Scripts
+### Other Tools
 
-- `npm run dev` - Start the development server
-- `npm run build` - Build the project for production
-- `npm run preview` - Preview the production build locally
-- `npm run lint` - Run ESLint for code quality checks
+* Git & GitHub
+* ESLint
 
-## Game Rules
+---
 
-1. Select a difficulty level to start
-2. Click on cards to flip them and reveal the fruit icons
-3. Find matching pairs by remembering card positions
-4. Complete the level before time runs out
-5. Unlock the next level upon successful completion
+## Key Features
+
+* Component-Based Architecture
+* State Management (useState/useEffect)
+* Responsive UI Design
+* Dynamic Card Rendering
+* Sound Effects and Animations
+* Progressive Level Unlocking
+* Timer Challenge
+
+---
+
+## Screens / Modules
+
+* Hero Screen
+* Level Selector
+* Gameplay Screen
+* Win Overlay
+
+---
+
+## Installation & Setup
+
+```bash
+# Clone repository
+git clone <https://github.com/Samriddhicollege/BCA-2081-3rdSemester-React-Flashcard>
+cd flashcards-game
+
+# Install dependencies
+npm install
+
+# Run frontend
+npm run dev
+```
+
+---
 
 ## Project Structure
 
 ```
 src/
 ├── components/
-│   ├── Card.jsx          # Individual card component
-│   ├── GameGrid.jsx      # Grid layout for cards
-│   └── LevelSelector.jsx # Level selection interface
+│   ├── Card.jsx
+│   ├── GameGrid.jsx
+│   └── LevelSelector.jsx
 ├── hooks/
-│   └── useGameLogic.js   # Game state and logic management
+│   └── useGameLogic.js
 ├── utils/
-│   └── soundUtils.js     # Sound effect management
-├── assets/               # Game assets (fruit icons)
-├── App.jsx               # Main application component
-└── main.jsx              # Application entry point
+│   └── soundUtils.js
+├── assets/
+├── App.jsx
+└── main.jsx
 ```
 
-## Contributing
+---
 
-Feel free to submit issues and enhancement requests!
+## GitHub & Live Demo
 
-## License
+* **GitHub Repository:** [https://github.com/Samriddhicollege/BCA-2081-3rdSemester-React-Flashcard]
+* **Live URL (if deployed):** [https://memoirflash.vercel.app/]
 
-This project is private and for personal use.
+---
+
+## Testing
+
+* Tested UI responsiveness on different screen sizes (mobile, tablet, desktop)
+* Verified game logic for card matching and timer
+* Checked edge cases (time expiration, level completion)
+
+---
+
+## Challenges Faced
+
+> Example:
+
+* Managing game state and timer logic in React
+* Implementing smooth card flip animations
+* Ensuring responsive design across devices
+
+
+
+---
+
+## Future Enhancements
+
+* Add online payment integration (eSewa/Khalti)
+* Improve UI/UX design with animations
+* Add real-time order tracking
+* Implement notification system for orders
+
+---
+
+## Acknowledgement
+
+> I would like to thank my instructor **Mr. Dipak Shrestha** for guidance and support throughout this project.
+
+---
+
+## Declaration
+
+> I hereby declare that this project is my original work and has been completed as part of my academic submission.
